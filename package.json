@@ -1,0 +1,35 @@
+{
+  "name": "poker-learner-app",
+  "version": "1.0.0",
+  "description": "Interactive poker learning application with real-time educational feedback",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest"
+  },
+  "dependencies": {
+    "expo": "~54.0.23",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "keywords": [
+    "poker",
+    "education",
+    "texas-holdem",
+    "learning",
+    "mobile-app",
+    "react-native"
+  ],
+  "author": "Poker Learner Team",
+  "private": true
+}
